@@ -22,4 +22,4 @@ After I build it, you will get a car like this
 
 ### Combine the Car and the tracking Camera
 The is some pins on the Zumo Car, that is only provided for connecting the ardunio, so I have to change the plan to use ardunio. Then I get a complete Tracking Robot.
-![Here is the picture](https://github.com/linw5/ECE387-Final-project/upload)
+![Here is the picture](https://github.com/linw5/ECE387-Final-project/blob/images/IMG_4394.JPG)
