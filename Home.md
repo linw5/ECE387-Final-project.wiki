@@ -1,25 +1,26 @@
-###Welcome to the ECE387-Final-project wiki!
+### Welcome to the ECE387-Final-project wiki!
 This is the wiki report for tracking robot created by Weipeng Lin.
 This project will help parents to take care of their kids and elders on the Gym, they will know what are their kids doing and if there are any dangerous things near them by the tracking camera and the robots will track of targets continuously.
 
-###Design Diary
+### Design Diary
 My design diary is where you can read about the process that we took to develop our project. Also, you can see the tasks we accomplished and the problems that we overcame. It also contains a fail project.
 
-###Tracking Cerma 
+### Tracking Cerma 
 I use pixy2 as the camera and I buy and build Pixy2 Pan-tilt Kit, I will explain and show how to make a tracking cerma and the library which is necessary.
 
-###Car
-You will see how I used a car with tracked and connect it with Arduino, combine Car part with the Camera, then I get a tracking robot. I will give the tutorial about how to make it and connect.
+### Car
+You will see how I used a car with tracked and connect it with Arduino, combine Car part with the Camera, then I get a tracking robot. There is a tutorial about how to make it and connect.
 
-###Other System
+### Other System
 In this page, I will show other sensors and modules in the project.
 
-###App
+### App
+You will see the function of the app, and the feedback when the bottom is pressed. Also, I will explain why I designed the app like that.
 There is a simple app to notify parents about the situation of their kids and elders. When the purpose is out of the camera, or there is anything dangerous item, there will be a buzzer to alarm.
 
-###Video Demonstrations
+### Video Demonstrations
 The video demonstrations page contains the links to the tracking robot videos. Furthermore, this page contains a picture of our final circuit diagram.
 
-###The cost
+### The cost
 In the cost page, I will show how much the project cost.
 
