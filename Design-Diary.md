@@ -8,4 +8,5 @@ The final product should look like this.
 * Then I download the software: Pixy2 Mon V2. Then I set the red ball as the target. So the tracking Camera will change the angle of observation when you move the ball. 
 ![Here is the picture](https://github.com/linw5/ECE387-Final-project/blob/images/Mon.png)
 * So the ball will always on the camera.
+
 ![Imgur Image](https://github.com/linw5/ECE387-Final-project/blob/images/pt2_20190518035200.gif)
