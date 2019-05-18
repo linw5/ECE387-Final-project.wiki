@@ -26,3 +26,5 @@ The video demonstrations page contains the links to the tracking robot videos. F
 ### The cost
 In the cost page, I will show how much the project cost.
 
+### References
+This page contains links to all the sources that we used for our project.
