@@ -25,3 +25,5 @@ The is some pins on the Zumo Car, that is only provided for connecting the ardun
 ![Here is the picture](https://github.com/linw5/ECE387-Final-project/blob/images/IMG_4394.JPG)
 
 ### Esp8266 Wifi module and buzzer
+I use Esp8266 connect with the ardunio and buzzer. When the ball is out of Camera, the ardunio will give an output voltage to Esp8266, then it will change the variable on the website. Then the app will notify the user.
+![Here is the picture](https://github.com/linw5/ECE387-Final-project/blob/images/wifri.png)
