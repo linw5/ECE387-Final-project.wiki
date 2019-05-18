@@ -1,8 +1,3 @@
-ECE 387
-Weipeng Lin
-Peter Jamison
-03/15/2019
-Final project proposal
 This project is a camera robot, it will help parents to take care of their kids on the Gym, they will know what are their kids doing and if there are any dangerous things near them by their phone app.
 The camera robots would satisfied several features below:
 * It can move by the wheels or track
