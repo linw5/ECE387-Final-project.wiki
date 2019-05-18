@@ -2,3 +2,10 @@
 In this page, You will how I build the project by Use spiral design way I use pixy2 as the camera at first, I buy and build Pixy2 Pan-tilt Kit to get a tracking camera, After that, I used a car with tracked and connect it with Arduino, combine Car part with the Camera, then I get a tracking robot. Then I add an Esp8266 wifi module to make communicate with Arduino and the app. Finally, I use a buzzer to notice and alarm people when there is anything dangerous.
 
 ### Tracking Camera
+*First of all, I buy a Pixy2 and a pan/tilt kit from Amazon, Then follow the tutorial from the website(https://docs.pixycam.com/wiki/doku.php?id=wiki:v2:assembling_pantilt_mechanism)
+The final product should look like this.
+![Here is the picture](https://github.com/linw5/ECE387-Final-project/blob/images/final.jpg)
+*Then I download the software: Pixy2 Mon V2. Then I set the red ball as the target. So the tracking Camera will change the angle of observation when you move the ball. 
+![Here is the picture](https://github.com/linw5/ECE387-Final-project/blob/images/Mon.png)
+So the ball will always on the camera.
+![Imgur Image](https://github.com/linw5/ECE387-Final-project/blob/images/pt2_20190518035200.gif)
