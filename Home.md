@@ -6,14 +6,14 @@ The page is the original proposal that I made at the beginning of our project. H
 ### Design Diary
 My design diary is where you can read about the process that I took to develop our project. Also, you can see the tasks we accomplished and the problems that we overcame. It also contains a fail project. Because of the tutorial has a lot of images and long, So I spilled it into 3 parts: 
 
-* Tracking Camera 
+* Tracking Camera:
 In this page, You will see the process of how to make a tracking camera.
 I use pixy2 as the camera and I buy and build Pixy2 Pan-tilt Kit, I will explain and show how to make a tracking cerma and the library which is necessary.
 
-* Car
+* Car:
 You will see how I used a car with tracked and connect it with Arduino, combine Car part with the Camera, then I get a tracking robot. There is a tutorial about how to make it and connect.
 
-* Other System
+* Other System:
 In this page, I will show other sensors and modules in the project.
 
 ### App
