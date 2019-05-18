@@ -21,5 +21,5 @@ After I build it, you will get a car like this
 ![Imgur Image](https://github.com/linw5/ECE387-Final-project/blob/images/zum2.png)
 
 ### Combine the Car and the tracking Camera
-The is some pins on the Zumo Car, that is only provided for connecting the ardunio, so I have to change the plan to use ardunio. Then I get a complete Tracking Robot.
+The is some pins on the Zumo Car, that is only provided for connecting the ardunio, so I have to change the plan to use ardunio.The Zumo car needs 4 AA battery as the power, it also will provide the power to supply Arduino. Then I get a complete Tracking Robot.
 ![Here is the picture](https://github.com/linw5/ECE387-Final-project/blob/images/IMG_4394.JPG)
