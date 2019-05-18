@@ -1,4 +1,4 @@
-### Resourse We used
+### Resource We used
 [ESP8266](https://randomnerdtutorials.com/esp8266-web-server-with-arduino-ide/)
 
 [App](http://appinventor.mit.edu/explore/)
