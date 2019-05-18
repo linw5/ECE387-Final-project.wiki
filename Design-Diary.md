@@ -15,5 +15,7 @@ The final product should look like this.
 * I buy a XiaoR Geek Smart Robot Car from the Amazon. However, the XiaoR Robot is too large. So the car can not get a good response when Camera follows the target.
 There is the image of XiaoR Geek Smart Robot Car.
 ![Imgur Image](https://github.com/linw5/ECE387-Final-project/blob/images/car1.png)
-Then I find a suitable car for this project. 
+Then I find a suitable car for this project: The Zumo.
 ![Imgur Image](https://github.com/linw5/ECE387-Final-project/blob/images/zumo.png)
+After I build it, you will get a car like this 
+![Imgur Image](https://github.com/linw5/ECE387-Final-project/blob/images/zum2.png)
