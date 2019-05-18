@@ -37,3 +37,4 @@ Some improvements that we could have made if we had more time would be to:
 **Here are a few problems that we could not find solutions for:**
 * Send the video from the Camera to the app 
 * Give a stable voltage to the Camera.
+* Fasten the wifi module and buzzer on the car.
