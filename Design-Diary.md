@@ -10,3 +10,8 @@ The final product should look like this.
 * So the ball will always on the camera.
 
 ![Imgur Image](https://github.com/linw5/ECE387-Final-project/blob/images/pt2_20190518035200.gif)
+
+###Car
+* I buy a XiaoR Geek Smart Robot Car from the Amazon. However, the XiaoR Robot is too large. So the car can not get a good response when Camera follows the target.
+There is the image of XiaoR Geek Smart Robot Car.
+![Imgur Image] (https://github.com/linw5/ECE387-Final-project/blob/images/car1.png)
