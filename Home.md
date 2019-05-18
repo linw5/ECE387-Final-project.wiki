@@ -1,7 +1,8 @@
 ### Welcome to the ECE387-Final-project wiki!
 This is the wiki report for tracking robot created by Weipeng Lin.
 This project will help parents to take care of their kids and elders on the Gym, they will know what are their kids doing and if there are any dangerous things near them by the tracking camera and the robots will track of targets continuously.
-
+### Proposal
+The page is the original proposal that I made at the beginning of our project. Here, you can find what our original plans were for the project and a more thorough description of the tracking robot.
 ### Design Diary
 My design diary is where you can read about the process that we took to develop our project. Also, you can see the tasks we accomplished and the problems that we overcame. It also contains a fail project.
 
