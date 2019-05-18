@@ -5,7 +5,8 @@ This project will help parents to take care of their kids and elders on the Gym,
 ### Design Diary
 My design diary is where you can read about the process that we took to develop our project. Also, you can see the tasks we accomplished and the problems that we overcame. It also contains a fail project.
 
-### Tracking Cerma 
+### Tracking Camera 
+In this page, You will see the process of how to make a tracking camera.
 I use pixy2 as the camera and I buy and build Pixy2 Pan-tilt Kit, I will explain and show how to make a tracking cerma and the library which is necessary.
 
 ### Car
