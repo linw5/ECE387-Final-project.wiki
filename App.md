@@ -16,4 +16,4 @@ I achieve this function in the mid-term project so It will not be a big problem,
 * For feature 3:
 Raspberry Pi has a wireless module called “Onboard WiFi”, I will figure out how it works and how to connect it with the computer. Then there is a challenge for me, that is how to record the video and send it to the phone by the app, the code part will be huge and difficult.
 * For feature 3:
-For feature 3, I will update the library of pixy2 so it will know the shape of the dangerous object. After that, it will send a dangerous alarm to notify the parents.
+I will update the library of pixy2 so it will know the shape of the dangerous object. After that, it will send a dangerous alarm to notify the parents.
